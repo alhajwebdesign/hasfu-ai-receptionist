@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-amber-950: #451a03;
+  --color-warm-900: #1c1917;
+  --color-warm-950: #0c0a09;
+}
+
+@layer base {
+  html,
+  body {
+    @apply bg-[#1a1410] text-stone-100 antialiased;
+    scroll-behavior: smooth;
+    /* Prevent pull-to-refresh on mobile browsers */
+    overscroll-behavior: none;
+  }
+
+  /* Custom scrollbar for chat area */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(180, 83, 9, 0.25);
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(180, 83, 9, 0.4);
+  }
+}
